@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python test_download.py)",
+      "Bash(python download_tle.py)",
+      "Bash(python -c \":*)",
+      "Bash(python download_tle.py --parse-only 202604032002.txt)",
+      "Bash(python update_feishu.py)"
+    ]
+  }
+}
